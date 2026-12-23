@@ -218,3 +218,20 @@ a {
 }
 .footer-form button:hover { background-color: #900; }
 .form-message { margin-top: 12px; color: #9be29b; }
+
+/* ---------- Responsive (tablette et téléphone) ---------- */
+@media (max-width: 1100px) {
+  .image2 { flex-wrap: wrap; }
+  .essaie, .essaie1, .essaie3 { flex: 1 1 260px; min-width: 0; }
+  .essaie img, .essaie1 img, .essaie3 img { max-width: 100%; }
+}
+@media (max-width: 700px) {
+  .back-home { top: 12px; left: 12px; padding: 10px 14px; }
+  .write1, .write2 { padding: 0 16px; }
+  .write2 { font-size: 17px; }
+  .image2 { margin-top: 20px; padding: 0 16px; }
+  .essaie, .essaie1, .essaie3 { flex-basis: 100%; }
+  .footer { padding: 40px 20px; }
+  .footer-form input { width: 100%; padding: 15px; }
+  .footer-form button { width: 100%; padding: 14px; }
+}

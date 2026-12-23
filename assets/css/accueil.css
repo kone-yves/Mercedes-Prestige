@@ -393,3 +393,38 @@ a.cat-card { display: block; text-decoration: none; color: inherit; }
 
 /* Message de confirmation de la newsletter */
 .form-message { margin-top: 1rem; color: #9be29b; }
+
+/* ---------- Responsive (tablette et téléphone) ---------- */
+@media (max-width: 1000px) {
+  .glass-header { flex-wrap: wrap; justify-content: space-between; gap: 0.6rem 1.5rem; padding: 0.9rem 1.5rem; }
+  .main-nav { order: 3; width: 100%; justify-content: space-between; gap: 0.4rem 1rem; flex-wrap: wrap; }
+  .main-nav a { padding: 0.5rem 0; }
+}
+@media (max-width: 768px) {
+  .info-grid { grid-template-columns: 1fr; gap: 1.2rem; }
+  .card { height: 460px; }
+  .card h3 { font-size: 1.4rem; }
+  .card-content, .info-overlay { padding: 1.5rem; }
+  .info-card { height: 340px; }
+  .gamme-header { margin-bottom: 2.5rem; }
+  .gamme-header h2 { font-size: 1.8rem; }
+  .gamme-actions { flex-wrap: wrap; gap: 0.8rem; }
+  .categories-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+  .cat-card { padding: 1.5rem 0.5rem; }
+  .cat-card img { max-width: 100%; }
+  .hero-content { max-width: 100%; }
+  .hero-content h1 { font-size: 2.3rem; }
+  section { padding-left: 1.2rem !important; padding-right: 1.2rem !important; }
+  .hero { padding-left: 0 !important; padding-right: 0 !important; }
+}
+@media (max-width: 768px) {
+  .newsletter { padding: 2.5rem 1.2rem; }
+  .newsletter h2 { font-size: 1.7rem; }
+  .newsletter-form { flex-direction: column; align-items: stretch; }
+  .newsletter-form input { width: 100%; min-width: 0; }
+}
+@media (max-width: 768px) {
+  .hero-content { padding: 0 1.2rem; }
+  .btn-primary, .btn-secondary, .btn-outline { max-width: 100%; white-space: normal; text-align: center; justify-content: center; }
+  footer, footer * { min-width: 0; }
+}
