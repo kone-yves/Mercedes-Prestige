@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mon compte</title>
+    <link rel="stylesheet" href="../assets/css/compte.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <script src="../assets/js/formulaires.js" defer></script>
+  </head>
+  <body>
+    <div class="wrapper">
+      <form class="form" data-message-position="inside" data-message="Connexion réussie (démonstration : aucune donnée n'est envoyée).">
+        <h1 class="title">Utilisateur</h1>
+        <div class="inp">
+          <input type="email" name="email" id="email" class="input" placeholder="Email" aria-label="Email" autocomplete="email" required />
+          <i class="fa-solid fa-user"></i>
+        </div>
+        <div class="inp">
+          <input
+            type="password"
+            name="motdepasse"
+            id="motdepasse"
+            class="input"
+            placeholder="Mot de passe"
+            aria-label="Mot de passe"
+            autocomplete="current-password"
+            required
+          />
+          <i class="fa-solid fa-lock"></i>
+        </div>
+        <button type="submit" class="submit">Se connecter</button>
+        <p class="footer">
+          Vous n'avez pas de compte ?
+          <a href="inscription.html" class="link">Merci de vous inscrire.</a>
+        </p>
+      </form>
+      <div></div>
+      <div class="banner">
+        <h1 class="wel_text">Bienvenue</h1>
+        <br />
+        <p class="para"></p>
+      </div>
+    </div>
+    <div class="cl"><a href="../index.html">← Retour à l'accueil</a></div>
+  </body>
+</html>

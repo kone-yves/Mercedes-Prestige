@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../assets/css/achat.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <script src="../assets/js/formulaires.js" defer></script>
+    <title>Commander</title>
+  </head>
+  <body>
+    <!-- Bouton Retour Accueil -->
+    <a href="../index.html" class="back-home">
+      <i class="fa-solid fa-house"></i> Accueil
+    </a>
+
+    <main class="page-commande">
+      <div class="image">
+        <img src="../assets/images/electrique/Mercedes-Logo.svg__1_-removebg-preview.png" alt="Logo Mercedes-Benz" />
+      </div>
+
+      <form class="commande" data-message="Merci ! Votre commande a bien été enregistrée. Un conseiller vous contactera rapidement.">
+        <div class="card">
+          <label for="nom">Nom</label>
+          <input type="text" id="nom" name="nom" placeholder="Nom" autocomplete="family-name" required />
+
+          <label for="prenom">Prénom</label>
+          <input type="text" id="prenom" name="prenom" placeholder="Prénom" autocomplete="given-name" required />
+
+          <label for="adresse">Adresse</label>
+          <input type="text" id="adresse" name="adresse" placeholder="Adresse" autocomplete="street-address" required />
+
+          <label for="vehicule">Véhicule</label>
+          <input type="text" id="vehicule" name="vehicule" placeholder="Véhicule" list="liste-vehicules" required />
+          <datalist id="liste-vehicules">
+            <option value="Mercedes-AMG G 63"></option>
+            <option value="Mercedes-AMG GT Coupé 63 S E PERFORMANCE"></option>
+            <option value="Mercedes-Maybach Classe S"></option>
+            <option value="Mercedes-Maybach SL 680 Monogram Series"></option>
+            <option value="Mercedes-Benz EQS Berline"></option>
+            <option value="Mercedes-Benz Classe C 300"></option>
+          </datalist>
+        </div>
+        <button type="submit">COMMANDER</button>
+      </form>
+    </main>
+  </body>
+</html>

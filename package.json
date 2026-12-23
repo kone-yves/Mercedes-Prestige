@@ -1,0 +1,14 @@
+{
+  "name": "mercedes",
+  "version": "1.0.0",
+  "description": "Mercedes model showcase site",
+  "main": "index.html",
+  "scripts": {
+    "dev": "live-server ."
+  },
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+}

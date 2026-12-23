@@ -1,0 +1,376 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.video {
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+#contvideo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(60%);
+}
+header {
+  position: relative;
+}
+.navbar {
+  position: absolute;
+  bottom: 50px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: white;
+  font-size: large;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+.Mercedes {
+  background-color: black;
+  padding: 15px 45px;
+  border: 2px solid #f5f5dc;
+}
+.navbarh {
+  color: white;
+  position: absolute;
+  top: 50%;
+  left: 5%;
+  transform: translateY(-50%);
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  font-size: 50px;
+}
+.navbarP {
+  color: white;
+  position: absolute;
+  bottom: 50px;
+  left: 5%;
+  font-size: 20px;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+}
+.font {
+  font-family: "Courier New", Courier, monospace;
+  margin-top: 50px;
+  margin-left: 50px;
+}
+.imagethree img {
+  width: 400px;
+}
+.imagethree {
+  display: flex;
+  align-items: stretch;
+  justify-content: space-around;
+  position: relative;
+}
+.imagethree img:hover {
+  transform: scale(1.04);
+  transition: 1s;
+}
+.write1img {
+  position: absolute;
+  top: 30px;
+  left: 50px;
+  color: white;
+}
+.write2img {
+  position: absolute;
+  top: 30px;
+  left: 500px;
+  color: white;
+}
+.write3img {
+  position: absolute;
+  top: 30px;
+  right: 250px;
+  color: white;
+}
+.writeh1img {
+  position: absolute;
+  bottom: 80px;
+  left: 50px;
+  color: white;
+  font-size: 25px;
+}
+.writeh2img {
+  position: absolute;
+  bottom: 80px;
+  left: 500px;
+  color: white;
+  font-size: 25px;
+}
+.writeh3img {
+  position: absolute;
+  bottom: 80px;
+  right: 120px;
+  color: white;
+  font-size: 25px;
+}
+.but1 {
+  position: absolute;
+  bottom: 30px;
+  left: 50px;
+  padding: 14px;
+  border-radius: 3px;
+  border: none;
+  cursor: pointer;
+}
+.but2 {
+  position: absolute;
+  bottom: 30px;
+  left: 500px;
+  padding: 14px;
+  border-radius: 3px;
+  border: none;
+  cursor: pointer;
+}
+.but3 {
+  position: absolute;
+  bottom: 30px;
+  right: 250px;
+  padding: 14px;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+}
+.but3:hover, .but2:hover, .but1:hover {
+  background-color: black;
+  transition: 1s;
+  color: white;
+}
+.iris1 {
+  background: linear-gradient(to bottom, #696969, #d3d3d3);
+  width: max-content;
+  padding: 40px;
+  padding-right: 350px;
+  margin-top: 110px;
+  margin-left: 30px;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  font-size: 20px;
+}
+.absolut {
+  margin-top: -211px;
+  margin-left: 300px;
+}
+.absolut img {
+  width: 250px;
+  height: 180px;
+}
+
+.iris2 {
+  background: linear-gradient(to bottom, #696969, #d3d3d3);
+  width: max-content;
+  padding: 40px;
+  padding-right: 300px;
+  margin-top: -109px;
+  margin-left: 690px;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  font-size: 20px;
+}
+.iris18 {
+  margin-top: -200px;
+  margin-left: 900px;
+}
+.nosoffre {
+  margin-left: 30px;
+  margin-top: 20px;
+}
+.imgcontainer img {
+  width: 300px;
+  height: 220px;
+}
+.imgcontainer {
+  display: flex;
+  justify-content: space-around;
+  align-items: stretch;
+  margin-top: 100px;
+  gap: 20px;
+}
+.shadown1, .shadown2 {
+  box-shadow: 0 0 3px rgb(0, 0, 0, 0.5);
+  border: #696969 1px solid;
+  background: linear-gradient(to top, white, #a9a9a9);
+  position: relative;
+  flex: 1;
+  padding-bottom: 20px;
+}
+#shadownd1 {
+  margin-top: 20px;
+}
+.center, .center1 {
+  text-align: center;
+}
+.deplacer, .deplacer1 {
+  margin-top: 50px;
+  text-align: center;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  font-size: 13px;
+}
+.centerP, .centerP1 {
+  margin-left: 60px;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  margin-top: 20px;
+}
+
+.Automatique, .Automatique1 {
+  margin-top: -19px;
+  margin-left: 155px;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+/* Re-position the logos safely within the relative card */
+.logo1, .logo12, .logo121 {
+  position: absolute;
+  left: 20%;
+  bottom: 200px;
+  font-size: 24px;
+}
+.logo2, .logo13, .logo131 {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: 200px;
+  font-size: 24px;
+}
+.logo3, .logo11, .logo111 {
+  position: absolute;
+  right: 20%;
+  bottom: 200px;
+  font-size: 24px;
+}
+.loyer, .loyer1 {
+  margin-top: 80px;
+  text-align: center;
+  background-color: #696969;
+  color: white;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  padding: 10px;
+}
+.prix, .prix1 {
+  text-align: center;
+  margin-top: 20px;
+  background-color: #696969;
+  color: white;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  padding: 10px;
+}
+
+.h1 {
+  margin-top: 50px;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  margin-left: 30px;
+}
+.button {
+  display: flex;
+  gap: 40px;
+  margin-top: 30px;
+  margin-left: 30px;
+}
+.button button {
+  padding: 15px 10px;
+  background-color: black;
+  color: white;
+  border: none;
+  border: #f5f5dc 1px solid;
+  cursor: pointer;
+}
+.stockvehicule {
+  margin-top: 70px;
+  background-color: #dcdcdc;
+  padding-top: 30px;
+  margin-left: 60px;
+  padding-bottom: 30px;
+  margin-right: 60px;
+  position: relative;
+}
+.adapté {
+  margin-left: 60px;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+.Découvrez {
+  margin-left: 60px;
+  margin-top: 20px;
+}
+.Trouvez {
+  position: absolute;
+  right: 60px;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: black;
+  color: white;
+  padding: 20px 30px;
+  cursor: pointer;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+.imgfin {
+  margin-top: 60px;
+  display: flex;
+  align-items: end;
+  justify-content: end;
+}
+.relative {
+  position: relative;
+}
+.marquemercedes {
+  position: absolute;
+  bottom: 250px;
+  left: 100px;
+  font-family: "Courier New", Courier, monospace;
+}
+.association {
+  position: absolute;
+  bottom: 150px;
+  left: 100px;
+  font-size: 20px;
+  color: #696969;
+}
+.plus {
+  position: absolute;
+  bottom: 50px;
+  left: 100px;
+  padding: 20px;
+  border: none;
+  border-radius: 5px;
+  background-color: black;
+  color: white;
+}
+.plus:hover {
+  background-color: #696969;
+  color: black;
+  transition: 1s;
+}
+.footer {
+  background-color: black;
+  color: white;
+  padding: 90px;
+  margin-top: 100px;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  position: relative;
+}
+
+.form {
+  position: absolute;
+  top: 80px;
+  right: 15%;
+}
+.form input {
+  padding: 20px 70px;
+  background-color: #a9a9a9;
+  border: none;
+  border: red 2px solid;
+}
+:placeholder-shown {
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+.form input:hover {
+  background-color: black;
+}
+a {
+  text-decoration: none;
+  color: white;
+}

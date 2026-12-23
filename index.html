@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="assets/css/accueil.css">
+    <title>Mercedes-Benz - Luxe et Performance</title>
+    <!-- Chargement d'une police plus moderne (Inter) -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="assets/js/formulaires.js" defer></script>
+</head>
+<body>
+    <header class="glass-header">
+        <div class="logo">
+            <a href="index.html">Mercedes-Benz</a>
+        </div>
+        <nav class="main-nav">
+            <a href="pages/vehicules.html">VÉHICULE</a>
+            <a href="pages/achat.html">ACHAT</a>
+            <a href="pages/electrique.html">ÉLECTRIQUE</a>
+            <a href="pages/compte.html">MON COMPTE</a>
+        </nav>
+        <div class="brand-nav">
+            <a href="pages/amg.html"><img src="assets/images/accueil/YVESLOGO.png" alt="AMG" class="amg-logo"></a>
+            <a href="pages/maybach.html">MAYBACH</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Section Hero Vidéo -->
+        <section class="hero reveal">
+            <video id="videomain" src="assets/videos/maybach-gls-600.mp4" autoplay loop muted></video>
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <h1>Le Sommet du Luxe.</h1>
+                <p>Découvrez notre vision de l'élégance et de la performance routière.</p>
+                <a href="#actualite" class="btn-primary">Explorer</a>
+            </div>
+        </section>
+
+        <!-- Section Actualité -->
+        <section id="actualite" class="actualite-section reveal">
+            <h2 class="section-title">Actualité & Offres</h2>
+            <div class="actualite-grid">
+                <div class="card card-large">
+                    <img src="assets/images/accueil/586955-mercedes-benz-un-bebe-g-wagen-serait-officiellement-en-route.jpeg" alt="G-Wagen">
+                    <div class="card-content">
+                        <h3>Découvrez notre prochain modèle phare.</h3>
+                        <a href="pages/compte.html" class="btn-secondary">En savoir plus <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="card card-square">
+                    <img src="assets/images/accueil/1737553141495.png" alt="S Class occasion">
+                    <div class="card-content">
+                        <h4>Mercedes Classe S d’occasion</h4>
+                        <h3>À partir de 319 € / mois*</h3>
+                        <p>LLD 48 mois 40 000 km - 1er loyer majoré de 4 100 €.</p>
+                        <a href="pages/compte.html" class="btn-secondary">En savoir plus <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Infos Véhicules -->
+        <section class="info-section reveal">
+            <div class="info-grid">
+                <div class="info-card">
+                    <img src="assets/images/accueil/neuve.jpg" alt="Neuf">
+                    <div class="info-overlay">
+                        <h3>Notre stock de véhicules neufs.</h3>
+                        <a href="pages/vehicules.html" class="btn-outline">En savoir plus</a>
+                    </div>
+                </div>
+                <div class="info-card">
+                    <img src="assets/images/accueil/1468359-borne-recharge-mercedes-salon-auto.jpg" alt="Recharge">
+                    <div class="info-overlay">
+                        <h3>Découvrez nos solutions de recharge.</h3>
+                        <a href="pages/compte.html" class="btn-outline">En savoir plus</a>
+                    </div>
+                </div>
+                <div class="info-card">
+                    <img src="assets/images/accueil/classe-e.jpg" alt="Class E">
+                    <div class="info-overlay">
+                        <h3>La Mercedes Classe E élue « Best Performer » 2024</h3>
+                        <a href="pages/compte.html" class="btn-outline">Découvrir la classe E</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Gamme -->
+        <section class="gamme-section reveal">
+            <div class="gamme-header">
+                <h2>Découvrez notre gamme de véhicules Mercedes-Benz.</h2>
+                <div class="gamme-actions">
+                    <a href="pages/vehicules.html" class="btn-primary">Découvrez tous nos modèles</a>
+                    <a href="pages/electrique.html" class="btn-secondary">Découvrez nos modèles 100% électriques</a>
+                </div>
+            </div>
+            
+            <div class="categories-grid">
+                <a class="cat-card" href="pages/vehicules.html">
+                    <img src="assets/images/accueil/1726220942728-removebg-preview.png" alt="Coupés">
+                    <span>Coupés</span>
+                </a>
+                <a class="cat-card" href="pages/vehicules.html">
+                    <img src="assets/images/accueil/47125-removebg-preview.png" alt="Berlines">
+                    <span>Berlines</span>
+                </a>
+                <a class="cat-card" href="pages/vehicules.html">
+                    <img src="assets/images/accueil/3382-photo-amg-gle-coupe-amg.png" alt="SUV">
+                    <span>SUV</span>
+                </a>
+                <a class="cat-card" href="pages/vehicules.html">
+                    <img src="assets/images/accueil/compacte2.png" alt="Compactes">
+                    <span>Compactes</span>
+                </a>
+                <a class="cat-card" href="pages/vehicules.html">
+                    <img src="assets/images/accueil/DEca.png" alt="Cabriolets">
+                    <span>Cabriolets</span>
+                </a>
+                <a class="cat-card" href="pages/vehicules.html">
+                    <img src="assets/images/accueil/van.png" alt="Vans">
+                    <span>Vans</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- Section Accessoires -->
+        <section class="accessoires-section reveal">
+            <h2 class="section-title">Nos Accessoires</h2>
+            <div class="accessories-grid">
+                <div class="item-card">
+                    <img src="assets/images/accueil/accesoir1.jpg" alt="Jante VIP">
+                    <div class="item-info">
+                        <h4>JANTE VIP</h4>
+                        <p class="price">150 000 FCFA</p>
+                        <a href="pages/achat.html" class="btn-buy">Acheter</a>
+                    </div>
+                </div>
+                <div class="item-card">
+                    <img src="assets/images/accueil/accesoir2.jpg" alt="Chapeau">
+                    <div class="item-info">
+                        <h4>CHAPEAU</h4>
+                        <p class="price">150 000 FCFA</p>
+                        <a href="pages/achat.html" class="btn-buy">Acheter</a>
+                    </div>
+                </div>
+                <div class="item-card">
+                    <img src="assets/images/accueil/accesoir3.jpg" alt="Charge">
+                    <div class="item-info">
+                        <h4>CHARGE</h4>
+                        <p class="price">150 000 FCFA</p>
+                        <a href="pages/achat.html" class="btn-buy">Acheter</a>
+                    </div>
+                </div>
+                <div class="item-card">
+                    <img src="assets/images/accueil/accesoir4.jpeg" alt="Commande">
+                    <div class="item-info">
+                        <h4>COMMANDE</h4>
+                        <p class="price">150 000 FCFA</p>
+                        <a href="pages/achat.html" class="btn-buy">Acheter</a>
+                    </div>
+                </div>
+                <div class="item-card">
+                    <img src="assets/images/accueil/accesoir5.jpg" alt="Volant">
+                    <div class="item-info">
+                        <h4>VOLANT</h4>
+                        <p class="price">150 000 FCFA</p>
+                        <a href="pages/achat.html" class="btn-buy">Acheter</a>
+                    </div>
+                </div>
+                <div class="item-card">
+                    <img src="assets/images/accueil/accesoir6.jpg" alt="Décoration">
+                    <div class="item-info">
+                        <h4>DÉCORATION</h4>
+                        <p class="price">150 000 FCFA</p>
+                        <a href="pages/achat.html" class="btn-buy">Acheter</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-container reveal">
+            <div class="newsletter">
+                <h2>Restez connecté à tout ce qui concerne les Mercedes-Benz.</h2>
+                <form class="newsletter-form" data-message="Merci ! Vous êtes inscrit à la newsletter.">
+                    <input type="email" name="email" placeholder="Adresse email*" aria-label="Adresse email" required>
+                    <button type="submit" class="btn-primary">S'inscrire</button>
+                </form>
+            </div>
+            <div class="socials">
+                <a class="social-link" href="https://www.facebook.com/MercedesBenz" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+                <a class="social-link" href="https://www.linkedin.com/company/mercedes-benz_ag" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                <a class="social-link" href="https://github.com" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                <a class="social-link" href="https://www.google.com/search?q=Mercedes-Benz" target="_blank" rel="noopener" aria-label="Google"><i class="fa-brands fa-google"></i></a>
+                <a class="social-link" href="https://www.instagram.com/mercedesbenz" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <a href="pages/mentions-legales.html#conditions">Conditions générales</a>
+            <a href="pages/mentions-legales.html#mentions">Mentions légales</a>
+            <a href="pages/mentions-legales.html#confidentialite">Confidentialité</a>
+        </div>
+    </footer>
+
+    <!-- Script pour l'animation au scroll -->
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const reveals = document.querySelectorAll('.reveal');
+
+            const observerOptions = {
+                root: null,
+                rootMargin: '0px',
+                threshold: 0.15
+            };
+
+            const observer = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if(entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, observerOptions);
+
+            reveals.forEach(reveal => {
+                observer.observe(reveal);
+            });
+        });
+    </script>
+</body>
+</html>

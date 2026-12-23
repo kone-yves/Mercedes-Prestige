@@ -1,0 +1,375 @@
+/* =========================================================
+   Page Mercedes-AMG
+   Mise en page en grilles/flex : plus aucun élément n'est placé
+   par rapport à toute la page (anciens top: 230vh, 600 %, 1011 %…),
+   l'affichage s'adapte donc à toutes les tailles d'écran.
+   ========================================================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: black;
+  color: white;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", Arial, sans-serif;
+}
+img {
+  max-width: 100%;
+  display: block;
+}
+a {
+  text-decoration: none;
+  color: white;
+}
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* ---------- En-tête vidéo ---------- */
+.hero {
+  position: relative;
+  height: 100vh;
+  min-height: 480px;
+  overflow: hidden;
+}
+.hero-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(50%);
+}
+.hero-content {
+  position: absolute;
+  left: 15%;
+  top: 50%;
+  transform: translateY(-50%);
+}
+.hero-title {
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  font-size: clamp(32px, 5vw, 50px);
+  font-weight: normal;
+}
+.navbar {
+  position: absolute;
+  bottom: 40px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+}
+.navbar a {
+  background-color: black;
+  padding: 15px 45px;
+  border: 2px solid #f5f5dc;
+  font-size: large;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  transition: background-color 0.3s;
+}
+.navbar a:hover,
+.navbar a[aria-current="page"] {
+  background-color: red;
+}
+
+/* ---------- Titres ---------- */
+.section-title {
+  font-family: "Courier New", Courier, monospace;
+  font-size: 32px;
+  margin: 50px 30px 30px;
+}
+.h1 {
+  margin: 70px 30px 0;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  font-size: 32px;
+  font-weight: normal;
+}
+
+/* ---------- Boutons ---------- */
+.btn-red {
+  display: inline-block;
+  padding: 20px 25px;
+  background-color: red;
+  color: white;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  transition: background-color 1s;
+}
+.btn-red:hover {
+  background-color: black;
+}
+.button {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px 40px;
+  margin: 30px 30px 0;
+}
+.button a {
+  padding: 15px 10px;
+  background-color: black;
+  border: #f5f5dc 1px solid;
+  font-size: 14px;
+  transition: background-color 0.3s;
+}
+.button a:hover {
+  background-color: red;
+}
+
+/* ---------- Actualité : cartes avec texte sur l'image ---------- */
+.news-grid {
+  display: grid;
+  grid-template-columns: 7fr 5fr;
+  gap: 30px;
+  padding: 0 30px;
+}
+.news-card {
+  position: relative;
+  overflow: hidden;
+  border: #f5f5dc 1px solid;
+  height: 650px;
+}
+.news-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: scale 1s;
+}
+.news-card:hover img {
+  scale: 1.03;
+}
+.news-text {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 120px 30px 30px;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.85), transparent);
+}
+.news-tag {
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  margin-bottom: 10px;
+}
+.news-text h3 {
+  font-family: "Courier New", Courier, monospace;
+  font-size: clamp(22px, 2.4vw, 30px);
+  margin-bottom: 25px;
+}
+
+/* ---------- Gamme : cartes grises ---------- */
+.models {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 90px 40px;
+  padding: 100px 30px 0;
+}
+.model-card {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  background: linear-gradient(to bottom, #696969, #d3d3d3);
+  padding: 40px;
+  min-height: 150px;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  font-size: 20px;
+  transition: transform 0.4s;
+}
+.model-card h3 {
+  font-size: 36px;
+  font-weight: normal;
+}
+.model-card img {
+  width: 55%;
+  max-width: 320px;
+  margin-top: -110px;
+  transition: scale 1s;
+}
+.model-card:hover img {
+  scale: 1.05;
+}
+
+/* ---------- Autre : texte + image en alternance ---------- */
+.feature {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  padding: 40px 30px;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  font-size: 20px;
+}
+.feature.reverse {
+  flex-direction: row-reverse;
+}
+.feature img {
+  width: 55%;
+  max-width: 700px;
+  transition: scale 1s;
+}
+.feature img:hover {
+  scale: 1.02;
+}
+.feature-text {
+  flex: 1;
+}
+.feature-text h3 {
+  font-size: 36px;
+  font-weight: normal;
+  margin-bottom: 20px;
+}
+.feature-text p {
+  margin-bottom: 30px;
+  color: #d3d3d3;
+}
+
+/* ---------- Pied de page ---------- */
+.footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  padding: 90px;
+  margin-top: 100px;
+  border-top: 1px solid #333;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+}
+.footer h2 {
+  font-weight: normal;
+  font-size: 30px;
+}
+.newsletter {
+  display: flex;
+}
+.newsletter input {
+  padding: 20px 30px;
+  min-width: 260px;
+  background-color: #a9a9a9;
+  border: red 2px solid;
+  color: white;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+.newsletter input::placeholder {
+  color: #eee;
+}
+.newsletter input:hover,
+.newsletter input:focus {
+  background-color: black;
+}
+.newsletter button {
+  padding: 0 25px;
+  background-color: red;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+.newsletter button:hover {
+  background-color: #b00000;
+}
+.form-message {
+  flex-basis: 100%;
+  color: #9be29b;
+}
+.socials {
+  display: flex;
+  gap: 20px;
+  font-size: 24px;
+}
+.social-link {
+  color: inherit;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+.social-link:hover {
+  color: red;
+}
+.cl {
+  padding: 0 90px 40px;
+}
+.cl a:hover {
+  color: red;
+}
+
+/* ---------- Tablette ---------- */
+@media (max-width: 1000px) {
+  .news-grid,
+  .models {
+    grid-template-columns: 1fr;
+  }
+  .news-card {
+    height: 520px;
+  }
+  .feature,
+  .feature.reverse {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .feature img {
+    width: 100%;
+  }
+  .footer {
+    padding: 60px 30px;
+  }
+  .cl {
+    padding: 0 30px 40px;
+  }
+}
+
+/* ---------- Mobile ---------- */
+@media (max-width: 600px) {
+  .navbar {
+    width: calc(100% - 32px);
+  }
+  .navbar a {
+    flex: 1;
+    padding: 12px 6px;
+    text-align: center;
+    font-size: 15px;
+  }
+  .hero-content {
+    left: 16px;
+    right: 16px;
+  }
+  .section-title,
+  .h1 {
+    margin-left: 16px;
+    margin-right: 16px;
+  }
+  .button {
+    margin: 30px 16px 0;
+  }
+  .news-grid,
+  .models,
+  .feature {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+  .news-card {
+    height: 420px;
+  }
+  .model-card {
+    padding: 25px;
+  }
+  .model-card h3,
+  .feature-text h3 {
+    font-size: 28px;
+  }
+  .newsletter {
+    width: 100%;
+  }
+  .newsletter input {
+    min-width: 0;
+    flex: 1;
+  }
+  .footer,
+  .cl {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+}
